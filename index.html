@@ -393,6 +393,23 @@
     background: var(--gold);
   }
 
+  /* 히어로 2단 (데스크톱) */
+  .hero-split { display: grid; gap: 24px; }
+  .hero-copy .hero-tag { margin-bottom: 18px; }
+  @media (min-width: 1000px) {
+    .hero-split {
+      grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+      gap: 56px;
+      align-items: center;
+    }
+    .hero h1 { font-size: clamp(40px, 3.5vw, 58px); }
+    .hero-note { margin-bottom: 26px; }
+    .hero-cta { max-width: none; flex-wrap: nowrap; }
+    .hero-cta .btn { padding: 16px 20px; font-size: 15.5px; }
+    .dash { max-width: none; margin-bottom: 18px; }
+    .hero-trust { margin-top: 0; }
+  }
+
   /* ---------- 경고등 섹션 카드 ---------- */
   .grid-3 {
     display: grid;
@@ -1294,16 +1311,25 @@
       </div>
     </div>
 
-    <div class="hero-tag rise">영통역 다모아프라자 506호 · 대표강사 이상혁 직강</div>
+    <div class="hero-split">
+    <div class="hero-copy">
+      <div class="hero-tag rise">영통역 다모아프라자 506호 · 대표강사 이상혁 직강</div>
 
-    <h1 class="rise">우리 아이 수학,<br />계기판 <span class="warn">경고등</span>이<br />뜨지 않습니다</h1>
+      <h1 class="rise">우리 아이 수학,<br />계기판 <span class="warn">경고등</span>이<br />뜨지 않습니다</h1>
 
-    <p class="hero-sub rise">
-      지나간 개념 후행부터 <strong>샅샅이.</strong><br />
-      2개월 코스 예방정비 — <strong>피트인 클럽.</strong>
-    </p>
-    <p class="hero-note rise">무리한 선행 대신, 구멍 0% 뼈대 다지기</p>
+      <p class="hero-sub rise">
+        지나간 개념 후행부터 <strong>샅샅이.</strong><br />
+        2개월 코스 예방정비 — <strong>피트인 클럽.</strong>
+      </p>
+      <p class="hero-note rise">무리한 선행 대신, 구멍 0% 뼈대 다지기</p>
 
+      <div class="hero-cta rise">
+        <a class="btn btn--primary" href="#apply">무료 진단평가 · 상담 신청</a>
+        <a class="btn btn--ghost" href="tel:01093006816">전화로 바로 문의</a>
+      </div>
+    </div>
+
+    <div class="hero-side">
     <div class="dash rise">
       <div class="dash-head"><span>PRE-DRIVE CHECK</span><b>정비 항목 3</b></div>
       <ul class="lights">
@@ -1340,15 +1366,12 @@
       </ul>
     </div>
 
-    <div class="hero-cta rise">
-      <a class="btn btn--primary" href="#apply">무료 진단평가 · 상담 신청</a>
-      <a class="btn btn--ghost" href="tel:01093006816">전화로 바로 문의</a>
-    </div>
-
     <div class="hero-trust rise">
       <span>초등 주 2회 26만 원부터</span>
       <span>타임당 소수정예</span>
       <span>주말·야간 아빠 상담 환영</span>
+    </div>
+    </div>
     </div>
   </div>
 </header>
