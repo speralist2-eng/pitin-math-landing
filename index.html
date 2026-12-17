@@ -1001,6 +1001,13 @@
     margin-bottom: 6px;
     letter-spacing: -0.01em;
   }
+  .field-hint {
+    margin: 6px 0 0;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: var(--ink-3);
+    letter-spacing: -0.01em;
+  }
   .field > label .req { color: var(--red); margin-left: 3px; }
   .field input[type="text"],
   .field input[type="tel"],
@@ -1369,7 +1376,8 @@
     <div class="hero-trust rise">
       <span>초등 주 2회 26만 원부터</span>
       <span>타임당 소수정예</span>
-      <span>주말·야간 아빠 상담 환영</span>
+      <span>평일 낮·저녁 상담 기본</span>
+      <span>주말·야간 아빠 상담도 환영</span>
     </div>
     </div>
     </div>
@@ -1696,9 +1704,10 @@
         </details>
 
         <details class="qa rise">
-          <summary>맞벌이라 평일 상담이 어렵습니다.</summary>
+          <summary>평일 낮이나 엄마 상담도 가능한가요?</summary>
           <div class="ans">
-            <p><strong>주말·야간 아빠 상담 환영합니다.</strong> 퇴근 후 저녁이나 주말 시간으로 잡아 드립니다.</p>
+            <p><strong>평일 낮·저녁 상담과 엄마 상담은 기본으로 가능합니다.</strong> 엄마가 직접 상담받으셔도, 아빠가 오셔도 모두 괜찮습니다. 편한 시간을 알려 주시면 그 시간에 맞춰 드립니다.</p>
+            <p><strong>맞벌이라 평일이 어려우시면, 주말·야간 상담도 함께 환영합니다.</strong> 퇴근 후 저녁이나 주말 시간으로 잡아 드립니다.</p>
             <p>전화 <a href="tel:01093006816" style="font-weight:800;color:var(--red-deep);text-decoration:none;">010-9300-6816</a> 으로 편한 시간을 알려 주세요.</p>
           </div>
         </details>
@@ -1732,7 +1741,7 @@
           <div class="lbl">Contact</div>
           <h3>전화 · 문자 상담</h3>
           <a class="tel-big" href="tel:01093006816">010-9300-6816</a>
-          <p style="margin-top:6px;">주말 · 야간 상담 환영</p>
+          <p style="margin-top:6px;">평일·주말 상담 · 엄마·아빠 모두 환영</p>
         </article>
       </div>
     </div>
@@ -1753,7 +1762,7 @@
             <li>진단 4칸 + 개념 구두 설명 체크</li>
             <li>취약단원 분석표 · 반 배치 의견</li>
             <li>학부모 15분 면담</li>
-            <li>주말·야간 아빠 상담 환영</li>
+            <li>평일·주말 상담 · 엄마·아빠 모두 환영</li>
           </ul>
         </div>
 
@@ -1805,7 +1814,8 @@
 
             <div class="field">
               <label for="f-time">희망 상담 시간</label>
-              <input id="f-time" name="time" type="text" placeholder="예) 평일 오후 7시 이후, 토요일 오전" />
+              <input id="f-time" name="time" type="text" placeholder="예) 평일 낮(엄마) · 평일 저녁 8시 · 토요일 오전" />
+              <p class="field-hint">평일 낮·저녁과 주말·야간 모두 가능합니다. 엄마·아빠 누구나 편한 시간으로 적어 주세요.</p>
             </div>
 
             <button class="form-submit" type="submit">무료 진단평가 신청하기</button>
@@ -1838,7 +1848,7 @@
 <div class="sticky">
   <div class="sticky-info">
     <strong>무료 진단평가 · 상담 신청</strong>
-    <span>주말·야간 아빠 상담 환영</span>
+    <span>평일·주말 상담 · 엄마·아빠 모두 환영</span>
   </div>
   <div class="sticky-actions">
     <a class="s-call" href="tel:01093006816">
