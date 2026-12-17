@@ -1094,87 +1094,30 @@
     text-align: center;
   }
 
-  /* ---------- 모달 ---------- */
-  .modal {
-    position: fixed;
-    inset: 0;
-    z-index: 200;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 18px;
-    background: rgba(7,14,31,0.62);
-    backdrop-filter: blur(4px);
+  /* ---------- Tally 임베드 ---------- */
+  .tally-embed {
+    position: relative;
+    margin: 2px 0 0;
+    min-height: 620px;
   }
-  .modal.open { display: flex; }
-  .modal-box {
-    background: #fff;
-    border-radius: 22px;
+  .tally-embed iframe {
     width: 100%;
-    max-width: 460px;
-    padding: 28px 24px 24px;
-    box-shadow: 0 30px 80px rgba(0,0,0,0.4);
-    max-height: 90vh;
-    overflow-y: auto;
-    animation: pop .22s ease;
-  }
-  @keyframes pop { from { transform: translateY(14px) scale(.98); opacity: 0; } to { transform: none; opacity: 1; } }
-  .modal-box .ok-mark {
-    width: 46px; height: 46px;
-    border-radius: 14px;
-    display: grid;
-    place-items: center;
-    background: var(--gold-soft);
-    color: #8A6412;
-    font-size: 22px;
-    font-weight: 900;
-    margin-bottom: 14px;
-  }
-  .modal-box h3 {
-    font-size: 19px;
-    font-weight: 900;
-    letter-spacing: -0.03em;
-    margin: 0 0 8px;
-  }
-  .modal-box p {
-    font-size: 14px;
-    color: var(--ink-2);
-    line-height: 1.68;
-    margin: 0 0 14px;
-  }
-  .modal-summary {
-    background: var(--paper-2);
-    border-radius: 12px;
-    padding: 14px 16px;
-    font-size: 13px;
-    color: var(--ink-2);
-    line-height: 1.7;
-    margin-bottom: 18px;
-    white-space: pre-line;
-    word-break: break-all;
-  }
-  .modal-actions { display: grid; gap: 9px; }
-  .modal-actions .btn { width: 100%; font-size: 15px; }
-  .modal-close {
-    display: block;
-    width: 100%;
-    margin-top: 6px;
-    padding: 11px;
     border: 0;
-    background: transparent;
-    color: var(--ink-3);
-    font-family: inherit;
-    font-size: 13.5px;
-    font-weight: 700;
-    cursor: pointer;
+    display: block;
+    min-height: 620px;
   }
-  .copied-note {
-    margin-top: 8px;
+  .fc-alt {
+    margin: 14px 0 0;
     font-size: 12px;
-    font-weight: 700;
-    color: #1F7A4D;
+    line-height: 1.65;
+    color: var(--ink-3);
     text-align: center;
-    min-height: 16px;
+  }
+  .fc-alt a {
+    color: var(--red-deep);
+    font-weight: 800;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(224,35,58,0.35);
   }
 
   /* ---------- 푸터 ---------- */
@@ -1768,59 +1711,18 @@
 
         <div class="form-card rise">
           <h3>상담 신청서</h3>
-          <p class="fc-sub">남겨 주시면 확인 후 연락드립니다. 급하시면 바로 전화 주셔도 됩니다.</p>
+          <p class="fc-sub">아래 신청서를 작성해 주시면 바로 접수됩니다. 확인 후 연락드립니다.</p>
 
-          <form id="applyForm" novalidate>
-            <div class="field-row">
-              <div class="field">
-                <label for="f-name">이름<span class="req">*</span></label>
-                <input id="f-name" name="name" type="text" autocomplete="name" placeholder="학부모님 성함" required />
-              </div>
-              <div class="field">
-                <label for="f-phone">연락처<span class="req">*</span></label>
-                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" required />
-              </div>
-            </div>
+          <div class="tally-embed">
+            <iframe data-tally-src="https://tally.so/embed/Z9VVB0?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                    loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0"
+                    title="1등급수학 피트인 클럽 · 무료 진단평가·상담 신청"></iframe>
+          </div>
 
-            <div class="field">
-              <label for="f-grade">학년<span class="req">*</span></label>
-              <select id="f-grade" name="grade" required>
-                <option value="">학년을 선택해 주세요</option>
-                <option>초4</option>
-                <option>초5</option>
-                <option>초6</option>
-                <option>중1</option>
-                <option>중2</option>
-                <option>중3</option>
-                <option>기타 / 예비 학년</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label>현재 고민 <span style="font-weight:500;color:var(--ink-3)">(복수 선택 가능)</span></label>
-              <div class="chips" id="worryChips" role="group" aria-label="현재 고민">
-                <button type="button" class="chip" aria-pressed="false" data-worry="개념 구멍">개념 구멍</button>
-                <button type="button" class="chip" aria-pressed="false" data-worry="반복 오답">반복 오답</button>
-                <button type="button" class="chip" aria-pressed="false" data-worry="서술형 공백">서술형 공백</button>
-                <button type="button" class="chip" aria-pressed="false" data-worry="선행 진도">선행 진도</button>
-                <button type="button" class="chip" aria-pressed="false" data-worry="내신 대비">내신 대비</button>
-                <button type="button" class="chip" aria-pressed="false" data-worry="공부 습관">공부 습관</button>
-              </div>
-              <div class="field" style="margin:10px 0 0;">
-                <label for="f-worry" class="sr-only">현재 고민 직접 입력</label>
-                <textarea id="f-worry" name="worry" placeholder="예) 중1인데 초6 분수 단원부터 막혀 있는 것 같아요. (직접 적어 주셔도 됩니다)"></textarea>
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="f-time">희망 상담 시간</label>
-              <input id="f-time" name="time" type="text" placeholder="예) 평일 낮(엄마) · 평일 저녁 8시 · 토요일 오전" />
-              <p class="field-hint">평일 낮·저녁과 주말·야간 모두 가능합니다. 엄마·아빠 누구나 편한 시간으로 적어 주세요.</p>
-            </div>
-
-            <button class="form-submit" type="submit">무료 진단평가 신청하기</button>
-            <p class="form-privacy">입력하신 내용은 상담 안내 외에는 사용하지 않습니다.</p>
-          </form>
+          <p class="fc-alt">
+            신청서가 보이지 않으면 <a href="https://tally.so/r/Z9VVB0" target="_blank" rel="noopener">여기서 열어 작성</a>하실 수 있습니다.<br />
+            급하시면 <a href="tel:01093006816">010-9300-6816</a>으로 전화 주세요.
+          </p>
         </div>
       </div>
     </div>
@@ -1859,33 +1761,15 @@
   </div>
 </div>
 
-<!-- ── 신청 완료 모달 ─────────────────────────────────────── -->
-<div class="modal" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-box">
-    <div class="ok-mark" aria-hidden="true">✓</div>
-    <h3 id="modalTitle">신청 내용을 확인해 주세요</h3>
-    <p>아래 내용으로 접수합니다. 문자로 보내시면 가장 빠르게 전달됩니다.</p>
-    <div class="modal-summary" id="modalSummary"></div>
-    <div class="modal-actions">
-      <a class="btn btn--primary" id="modalSms" href="#">문자로 보내기</a>
-      <a class="btn btn--dark" id="modalCall" href="tel:01093006816">전화로 바로 상담하기</a>
-      <button class="btn btn--ghost" id="modalCopy" type="button" style="background:#F5F7FB;border-color:rgba(12,23,48,0.15);color:#0B1220;">신청 내용 복사</button>
-    </div>
-    <div class="copied-note" id="copiedNote"></div>
-    <button class="modal-close" id="modalClose" type="button">닫기</button>
-  </div>
-</div>
-
 <script>
 /* =========================================================================
    피트인 클럽 상세페이지 스크립트
    -------------------------------------------------------------------------
-   [연동 훅] 지금은 백엔드가 없어서 "문자 보내기 / 전화 / 복사" fallback으로
-   동작합니다. Tally나 Google Form을 붙일 때는 FORM_ENDPOINT에 엔드포인트를
-   넣고 submitForm()의 else 분기로 보내면 됩니다. (아래 TODO 참고)
+   상담 신청은 Tally 폼(https://tally.so/r/Z9VVB0)을 #apply 카드에 임베드해
+   접수합니다. 응답은 Tally 대시보드(Submissions)에 저장되고, 새 응답마다
+   speralist2@gmail.com 으로 이메일 알림이 갑니다. 폼 임베드/리사이즈는
+   페이지 하단의 tally.so/widgets/embed.js 가 처리합니다.
    ========================================================================= */
-
-var FORM_ENDPOINT = ''; // TODO: 예) 'https://tally.so/r/XXXXXX' 또는 Google Form action URL
 
 document.addEventListener('DOMContentLoaded', function () {
 
@@ -1923,104 +1807,8 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  /* ---------- 3. 고민 선택 칩 ---------- */
-  var chips = document.querySelectorAll('#worryChips .chip');
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      var on = chip.getAttribute('aria-pressed') === 'true';
-      chip.setAttribute('aria-pressed', on ? 'false' : 'true');
-    });
-  });
-  function selectedWorries() {
-    return Array.prototype.slice.call(document.querySelectorAll('#worryChips .chip[aria-pressed="true"]'))
-      .map(function (c) { return c.getAttribute('data-worry'); });
-  }
 
-  /* ---------- 4. 폼 제출 ---------- */
-  var form = document.getElementById('applyForm');
-  var modal = document.getElementById('applyModal');
-  var summaryEl = document.getElementById('modalSummary');
-  var smsLink = document.getElementById('modalSms');
-  var copyBtn = document.getElementById('modalCopy');
-  var copiedNote = document.getElementById('copiedNote');
-  var TEL = '01093006816';
-
-  function openModal() { modal.classList.add('open'); document.body.style.overflow = 'hidden'; }
-  function closeModal() { modal.classList.remove('open'); document.body.style.overflow = ''; copiedNote.textContent = ''; }
-
-  document.getElementById('modalClose').addEventListener('click', closeModal);
-  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
-
-  function buildSummary(d) {
-    var lines = [];
-    lines.push('· 이름: ' + d.name);
-    lines.push('· 연락처: ' + d.phone);
-    lines.push('· 학년: ' + d.grade);
-    if (d.worry) lines.push('· 고민: ' + d.worry);
-    lines.push('· 희망 시간: ' + d.time);
-    lines.push('');
-    lines.push('[피트인 클럽 무료 진단평가 신청]');
-    return lines.join('\n');
-  }
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-
-    var name = document.getElementById('f-name').value.trim();
-    var phone = document.getElementById('f-phone').value.trim();
-    var grade = document.getElementById('f-grade').value;
-    var worryFree = document.getElementById('f-worry').value.trim();
-    var time = document.getElementById('f-time').value.trim() || '시간 추후 협의';
-
-    if (!name) { document.getElementById('f-name').focus(); alert('성함을 적어 주세요.'); return; }
-    if (!phone) { document.getElementById('f-phone').focus(); alert('연락처를 적어 주세요.'); return; }
-    if (!grade) { document.getElementById('f-grade').focus(); alert('학년을 선택해 주세요.'); return; }
-
-    var worryParts = selectedWorries();
-    if (worryFree) worryParts.push(worryFree);
-    var worry = worryParts.join(' / ') || '미입력';
-
-    var data = { name: name, phone: phone, grade: grade, worry: worry, time: time };
-    var summary = buildSummary(data);
-
-    /* TODO: Tally / Google Form 연동
-       if (FORM_ENDPOINT) {
-         fetch(FORM_ENDPOINT, {
-           method: 'POST',
-           headers: { 'Content-Type': 'application/json' },
-           body: JSON.stringify(data)
-         }).catch(function () {}).finally(function () { showResult(summary); });
-         return;
-       }
-    */
-    showResult(summary);
-  });
-
-  function showResult(summary) {
-    summaryEl.textContent = summary;
-    smsLink.href = 'sms:' + TEL + '?body=' + encodeURIComponent(summary);
-    copyBtn.onclick = function () {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(summary).then(function () {
-          copiedNote.textContent = '복사되었습니다. 문자나 카톡에 붙여 넣어 주세요.';
-        }).catch(function () {
-          copiedNote.textContent = '복사가 막혀 있습니다. 길게 눌러 직접 복사해 주세요.';
-        });
-      } else {
-        var ta = document.createElement('textarea');
-        ta.value = summary;
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); copiedNote.textContent = '복사되었습니다.'; }
-        catch (err) { copiedNote.textContent = '복사가 막혀 있습니다. 길게 눌러 직접 복사해 주세요.'; }
-        document.body.removeChild(ta);
-      }
-    };
-    openModal();
-  }
-
-  /* ---------- 5. 앵커 이동 시 상단바 높이 보정 ---------- */
+  /* ---------- 3. 앵커 이동 시 상단바 높이 보정 ---------- */
   document.querySelectorAll('a[href^="#"]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       var id = a.getAttribute('href');
@@ -2034,5 +1822,8 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
+
+<!-- Tally 폼 임베드 (자동 높이 조절) -->
+<script async src="https://tally.so/widgets/embed.js"></script>
 </body>
 </html>
