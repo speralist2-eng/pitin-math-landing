@@ -927,6 +927,34 @@
     text-decoration: none;
     font-variant-numeric: tabular-nums;
   }
+  .map-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .map-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid var(--line);
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    text-decoration: none;
+    transition: border-color .15s ease, color .15s ease;
+  }
+  .map-links a:hover { border-color: var(--red); color: var(--red-deep); }
+  .map-links a::before {
+    content: "";
+    width: 7px; height: 7px;
+    border-radius: 2px;
+    background: var(--red);
+  }
 
   /* ---------- 신청 폼 ---------- */
   .apply-wrap {
@@ -1319,8 +1347,8 @@
     <div class="hero-trust rise">
       <span>초등 주 2회 26만 원부터</span>
       <span>타임당 소수정예</span>
-      <span>평일 낮·저녁 상담 기본</span>
-      <span>주말·야간 아빠 상담도 환영</span>
+      <span>전화·문자 365일 10:00~24:00</span>
+      <span>엄마·아빠 모두 환영</span>
     </div>
     </div>
     </div>
@@ -1544,7 +1572,7 @@
       </div>
 
       <p class="cur-note rise">
-        ※ 학원비는 월 교습비 기준이며, 반 편성과 시간표는 진단 결과와 상담으로 확정합니다.
+        ※ 학원비는 월 교습비 기준이며, 교재비 및 반 편성·시간표는 진단 결과와 상담 후 안내해 드립니다.
       </p>
     </div>
   </section>
@@ -1649,14 +1677,16 @@
         <details class="qa rise">
           <summary>평일 낮이나 엄마 상담도 가능한가요?</summary>
           <div class="ans">
-            <p><strong>평일 낮·저녁 상담과 엄마 상담은 기본으로 가능합니다.</strong> 엄마가 직접 상담받으셔도, 아빠가 오셔도 모두 괜찮습니다. 편한 시간을 알려 주시면 그 시간에 맞춰 드립니다.</p>
-            <p><strong>맞벌이라 평일이 어려우시면, 주말·야간 상담도 함께 환영합니다.</strong> 퇴근 후 저녁이나 주말 시간으로 잡아 드립니다.</p>
+            <p><strong>전화·문자 상담은 평일·주말 365일 오전 10시부터 밤 12시까지 받습니다.</strong> 엄마가 직접 상담받으셔도, 아빠가 오셔도 모두 괜찮습니다. 편한 시간을 알려 주시면 그 시간에 맞춰 드립니다.</p>
+            <p><strong>전화를 받지 못하면 문자를 남겨 주세요. 확인하는 대로 콜백 드립니다.</strong> 학원에서 얼굴 보고 하시는 대면 상담은 개별 문의로 일정을 잡습니다.</p>
             <p>전화 <a href="tel:01093006816" style="font-weight:800;color:var(--red-deep);text-decoration:none;">010-9300-6816</a> 으로 편한 시간을 알려 주세요.</p>
           </div>
         </details>
       </div>
     </div>
   </section>
+
+  <!-- [3월 이후 확장 슬롯] 실제 학부모 후기·90분 설명회 섹션 -->
 
   <!-- ── 오시는 길 ────────────────────────────────────────── -->
   <section class="sec" id="visit">
@@ -1672,6 +1702,10 @@
           <div class="lbl">Address</div>
           <h3>다모아프라자 5층 506호</h3>
           <p>경기도 수원시 영통구 영통동 959-4<br />영통역 8번 출구 · 1등급수학 초·중등부</p>
+          <div class="map-links">
+            <a href="https://map.naver.com/p/search/%EC%98%81%ED%86%B5%EB%8F%99%20%EB%8B%A4%EB%AA%A8%EC%95%84%ED%94%84%EB%9D%BC%EC%9E%90" target="_blank" rel="noopener">네이버 지도</a>
+            <a href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%20%EC%88%98%EC%9B%90%EC%8B%9C%20%EC%98%81%ED%86%B5%EA%B5%AC%20%EB%B4%89%EC%98%81%EB%A1%9C%201569%20%EB%8B%A4%EB%AA%A8%EC%95%84%ED%94%84%EB%9D%BC%EC%9E%90" target="_blank" rel="noopener">카카오맵</a>
+          </div>
         </article>
 
         <article class="vcard rise">
@@ -1684,7 +1718,8 @@
           <div class="lbl">Contact</div>
           <h3>전화 · 문자 상담</h3>
           <a class="tel-big" href="tel:01093006816">010-9300-6816</a>
-          <p style="margin-top:6px;">평일·주말 상담 · 엄마·아빠 모두 환영</p>
+          <p style="margin-top:6px;">전화·문자 365일 10:00~24:00<br />엄마·아빠 모두 환영</p>
+          <p style="margin-top:4px;font-size:12.5px;color:var(--ink-3);">전화를 받지 못하면 문자 남겨주시면 콜백 드립니다 · 대면 상담은 개별 문의</p>
         </article>
       </div>
     </div>
@@ -1698,14 +1733,15 @@
           <span class="eyebrow">Apply</span>
           <h2>무료 진단평가 ·<br />1:1 상담 신청</h2>
           <p>
-            아이의 지금 상태를 먼저 확인합니다. 진단 결과와 취약단원 분석표는
-            등록하지 않으셔도 드립니다.
+            아이의 지금 상태를 먼저 확인합니다. 무료 진단 결과와 취약단원 분석표는
+            등록하지 않으셔도 제공해 드립니다.
           </p>
           <ul class="facts">
             <li>진단 4칸 + 개념 구두 설명 체크</li>
             <li>취약단원 분석표 · 반 배치 의견</li>
             <li>학부모 15분 면담</li>
-            <li>평일·주말 상담 · 엄마·아빠 모두 환영</li>
+            <li>전화·문자 365일 10:00~24:00 · 엄마·아빠 모두 환영</li>
+            <li>대면 상담은 개별 문의로 일정 조율</li>
           </ul>
         </div>
 
@@ -1750,7 +1786,7 @@
 <div class="sticky">
   <div class="sticky-info">
     <strong>무료 진단평가 · 상담 신청</strong>
-    <span>평일·주말 상담 · 엄마·아빠 모두 환영</span>
+    <span>365일 10:00~24:00 전화·문자 · 엄마·아빠 환영</span>
   </div>
   <div class="sticky-actions">
     <a class="s-call" href="tel:01093006816">
