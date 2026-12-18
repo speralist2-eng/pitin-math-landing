@@ -2371,7 +2371,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <!-- 채널 추적: /carrot · /insta 등 경로 또는 ?utm_source= 값을 Tally 폼으로 자동 전달 -->
 <script>
 (function () {
-  var CHANNELS = ['carrot', 'insta', 'naver', 'a4', 'magnet', 'banner', 'xbanner', 'grad'];
+  var CHANNELS = ['carrot', 'insta', 'naver', 'a4', 'magnet', 'banner', 'xbanner', 'grad', 'kakao'];
   var seg = location.pathname.replace(/^\/+|\/+$/g, '').split('/')[0].toLowerCase();
   var src = (new URLSearchParams(location.search).get('utm_source') || (CHANNELS.indexOf(seg) > -1 ? seg : '')).trim();
   if (!src) return;

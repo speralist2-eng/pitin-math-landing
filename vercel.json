@@ -7,7 +7,8 @@
     { "source": "/magnet", "destination": "/index.html" },
     { "source": "/banner", "destination": "/index.html" },
     { "source": "/xbanner", "destination": "/index.html" },
-    { "source": "/grad", "destination": "/index.html" }
+    { "source": "/grad", "destination": "/index.html" },
+    { "source": "/kakao", "destination": "/index.html" }
   ],
   "redirects": [
     { "source": "/carrot/", "destination": "/carrot", "permanent": true },
@@ -17,6 +18,7 @@
     { "source": "/magnet/", "destination": "/magnet", "permanent": true },
     { "source": "/banner/", "destination": "/banner", "permanent": true },
     { "source": "/xbanner/", "destination": "/xbanner", "permanent": true },
-    { "source": "/grad/", "destination": "/grad", "permanent": true }
+    { "source": "/grad/", "destination": "/grad", "permanent": true },
+    { "source": "/kakao/", "destination": "/kakao", "permanent": true }
   ]
 }
