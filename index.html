@@ -524,6 +524,15 @@
     font-weight: 900;
     color: var(--red-deep);
   }
+  @media (min-width: 780px) {
+    .theme-hook {
+      grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr);
+      align-items: center;
+      column-gap: 18px;
+      row-gap: 6px;
+    }
+    .theme-hook-badge { margin-bottom: 0; }
+  }
   .theme-stat strong {
     display: block;
     margin-top: 5px;
