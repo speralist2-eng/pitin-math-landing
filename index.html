@@ -241,7 +241,7 @@
     margin-bottom: 20px;
   }
   .hero h1 {
-    font-size: clamp(30px, 7.6vw, 54px);
+    font-size: clamp(28px, 7.6vw, 54px);
     line-height: 1.24;
     font-weight: 900;
     letter-spacing: -0.045em;
@@ -273,11 +273,11 @@
     position: absolute;
     top: 0;
     right: 0;
-    width: 80px;
+    width: 90px;
     margin: 0;
-    padding: 3px 3px 0;
-    border-radius: 18px 18px 14px 14px;
-    background: linear-gradient(180deg, rgba(227,176,75,0.34) 0%, rgba(224,35,58,0.20) 55%, rgba(255,255,255,0.06) 100%);
+    padding: 0;
+    border-radius: 16px;
+    background: #F2F2F4;
     border: 1px solid rgba(255,255,255,0.22);
     box-shadow: 0 12px 26px rgba(0,0,0,0.38);
     overflow: hidden;
@@ -285,14 +285,14 @@
   }
   .hero-profile picture { display: block; }
   .hero-profile img { width: 100%; height: auto; display: block; }
-  @media (min-width: 360px) { .hero-profile { width: 104px; } }
-  @media (min-width: 390px) { .hero-profile { width: 120px; } }
-  @media (min-width: 520px) { .hero-profile { width: 170px; } }
+  @media (min-width: 360px) { .hero-profile { width: 114px; } }
+  @media (min-width: 390px) { .hero-profile { width: 140px; } }
+  @media (min-width: 520px) { .hero-profile { width: 190px; } }
   @media (min-width: 700px) {
-    .hero-profile { width: 232px; padding: 4px 4px 0; border-radius: 24px 24px 18px 18px; }
+    .hero-profile { width: 256px; }
   }
   @media (min-width: 1000px) {
-    .hero-profile { width: clamp(160px, 15.5vw, 200px); }
+    .hero-profile { width: clamp(178px, 15.5vw, 200px); }
   }
 
   /* 계기판 패널 */
@@ -430,7 +430,7 @@
       gap: 56px;
       align-items: center;
     }
-    .hero h1 { font-size: clamp(40px, 3.5vw, 58px); }
+    .hero h1 { font-size: clamp(40px, 3.5vw, 50px); }
     .hero-note { margin-bottom: 26px; }
     .hero-cta { max-width: none; flex-wrap: nowrap; }
     .hero-cta .btn { padding: 16px 20px; font-size: 15.5px; }
@@ -1587,7 +1587,7 @@
       <div class="hero-tag rise">영통역 다모아프라자 506호 · 대표강사 이상혁 직강</div>
 
       <div class="hero-title-wrap rise">
-        <h1>우리 아이 수학,<br />계기판 <span class="warn">경고등</span>이<br />뜨지 않습니다</h1>
+        <h1>우리 아이 수학,<br />계기판 <span class="warn">경고등</span>이<br />뜨기 전에<br />예방정비!</h1>
         <figure class="hero-profile" aria-label="대표강사 이상혁 프로필 사진">
           <picture>
             <source srcset="assets/instructor-hero.webp" type="image/webp" />
@@ -1600,7 +1600,7 @@
         지나간 개념 후행부터 <strong>샅샅이.</strong><br />
         2개월 코스 예방정비 — <strong>피트인 클럽.</strong>
       </p>
-      <p class="hero-note rise">무리한 선행 대신, 구멍 0% 뼈대 다지기</p>
+      <p class="hero-note rise">무리한 선행 대신, 현행 80% 완성도를 확실하게!</p>
 
       <div class="hero-cta rise">
         <a class="btn btn--primary" href="#apply">무료 진단평가 · 상담 신청</a>
