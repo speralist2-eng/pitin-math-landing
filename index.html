@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>피트인 클럽 · 1등급수학 초·중등부 | 우리 아이 수학, 계기판 경고등이 뜨지 않습니다</title>
-<meta name="description" content="영통역 1등급수학 초·중등부 「피트인 클럽」. 무리한 선행 대신 구멍 0% 뼈대 다지기. 지나간 개념 후행부터 샅샅이, 2개월 코스 예방정비. 대표강사 이상혁 직강." />
+<meta name="description" content="영통역 1등급수학 초·중등부 「피트인 클럽」. 무리한 선행 대신 구멍 0% 뼈대 다지기. 놓친 현행 수학 구멍부터 샅샅이, 2개월 코스 예방정비. 대표강사 이상혁 직강." />
 <meta name="theme-color" content="#070E1F" />
 <link rel="icon" href="assets/favicon.png" />
 <link rel="apple-touch-icon" href="assets/logo-180.png" />
@@ -1590,9 +1590,27 @@
   .s-call { background: var(--paper-2); color: var(--ink); border: 1px solid var(--line); }
   .s-apply { background: var(--red); color: #fff; box-shadow: 0 8px 18px rgba(224,35,58,0.3); }
   @media (max-width: 400px) {
-    .sticky-info { display: none; }
-    .sticky-actions { flex: 1; }
-    .sticky-actions a { flex: 1; justify-content: center; }
+    body { padding-bottom: calc(116px + env(safe-area-inset-bottom)); }
+    .sticky {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+      padding-top: 10px;
+    }
+    .sticky-info {
+      display: block;
+      flex: none;
+      text-align: center;
+    }
+    .sticky-info strong {
+      font-size: 13px;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+    }
+    .sticky-info .sticky-line-short { font-size: 11.5px; }
+    .sticky-actions { flex: 1; width: 100%; }
+    .sticky-actions a { flex: 1; justify-content: center; padding: 11px 12px; }
   }
 
   /* ---------- 등장 애니메이션 ---------- */
@@ -1669,7 +1687,7 @@
       </div>
 
       <p class="hero-sub rise">
-        지나간 개념 후행부터 <strong>샅샅이.</strong><br />
+        놓친 현행 수학 구멍부터 <strong>샅샅이.</strong><br />
         2개월 코스 예방정비 — <strong>피트인 클럽.</strong>
       </p>
       <p class="hero-note rise">무리한 선행 대신, 현행 80% 완성도를 확실하게!</p>
@@ -2348,6 +2366,26 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+</script>
+
+<!-- 채널 추적: /carrot · /insta 등 경로 또는 ?utm_source= 값을 Tally 폼으로 자동 전달 -->
+<script>
+(function () {
+  var CHANNELS = ['carrot', 'insta', 'naver', 'a4', 'magnet', 'banner', 'xbanner', 'grad'];
+  var seg = location.pathname.replace(/^\/+|\/+$/g, '').split('/')[0].toLowerCase();
+  var src = (new URLSearchParams(location.search).get('utm_source') || (CHANNELS.indexOf(seg) > -1 ? seg : '')).trim();
+  if (!src) return;
+  document.querySelectorAll('iframe[data-tally-src]').forEach(function (el) {
+    var u = new URL(el.getAttribute('data-tally-src'), location.href);
+    u.searchParams.set('utm_source', src);
+    el.setAttribute('data-tally-src', u.toString());
+  });
+  document.querySelectorAll('a[href*="tally.so/r/"]').forEach(function (a) {
+    var u = new URL(a.href, location.href);
+    u.searchParams.set('utm_source', src);
+    a.setAttribute('href', u.toString());
+  });
+})();
 </script>
 
 <!-- Tally 폼 임베드 (자동 높이 조절) -->

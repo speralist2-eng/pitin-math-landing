@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/carrot", "destination": "/index.html" },
+    { "source": "/insta", "destination": "/index.html" },
+    { "source": "/naver", "destination": "/index.html" },
+    { "source": "/a4", "destination": "/index.html" },
+    { "source": "/magnet", "destination": "/index.html" },
+    { "source": "/banner", "destination": "/index.html" },
+    { "source": "/xbanner", "destination": "/index.html" },
+    { "source": "/grad", "destination": "/index.html" }
+  ]
+}
