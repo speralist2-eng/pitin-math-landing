@@ -406,20 +406,38 @@
     box-shadow: 0 12px 26px rgba(7,14,31,0.22);
   }
   .hero-trust {
+    list-style: none;
+    margin: 22px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 7px;
+    font-size: 13px;
+    line-height: 1.5;
+    letter-spacing: -0.015em;
+    color: rgba(238,242,250,0.82);
+  }
+  .hero-trust li {
     display: flex;
-    flex-wrap: wrap;
-    gap: 8px 18px;
-    margin-top: 22px;
+    align-items: flex-start;
+    gap: 9px;
+    min-width: 0;
+  }
+  .hero-trust li::before {
+    content: "";
+    width: 5px; height: 5px;
+    margin-top: 0.58em;
+    border-radius: 50%;
+    background: var(--gold);
+    flex: 0 0 auto;
+  }
+  .hero-trust strong { color: #fff; font-weight: 700; }
+  .hero-trust .t-sub {
+    display: block;
+    margin-top: 1px;
     font-size: 12.5px;
     color: rgba(238,242,250,0.6);
   }
-  .hero-trust span { display: inline-flex; align-items: center; gap: 6px; }
-  .hero-trust span::before {
-    content: "";
-    width: 5px; height: 5px;
-    border-radius: 50%;
-    background: var(--gold);
-  }
+  .hero-trust .t-nw { white-space: nowrap; }
 
   /* 히어로 2단 (데스크톱) */
   .hero-split { display: grid; gap: 24px; }
@@ -435,7 +453,7 @@
     .hero-cta { max-width: none; flex-wrap: nowrap; }
     .hero-cta .btn { padding: 16px 20px; font-size: 15.5px; }
     .dash { max-width: none; margin-bottom: 18px; }
-    .hero-trust { margin-top: 0; }
+    .hero-trust { margin-top: 0; font-size: 13.5px; }
   }
 
   /* ---------- 100대 핵심 테마 · 개념 바코드 ---------- */
@@ -1645,12 +1663,19 @@
       </ul>
     </div>
 
-    <div class="hero-trust rise">
-      <span>초등 주 2회 26만 원부터</span>
-      <span>타임당 소수정예</span>
-      <span>전화·문자 365일 10:00~24:00</span>
-      <span>엄마·아빠 모두 환영</span>
-    </div>
+    <ul class="hero-trust rise" aria-label="수업·상담 요약">
+      <li><span>초등 주 2회 2시간 <strong>26만 원</strong></span></li>
+      <li><span>초등 주 2회 3시간 <strong>32만 원</strong></span></li>
+      <li><span>중등 주 2회 3시간 <strong>36만 원</strong></span></li>
+      <li>
+        <span>
+          <strong>타임당 소수정예</strong>
+          <span class="t-sub"><span class="t-nw">1~2월 개별진도반 정원 5명</span> · <span class="t-nw">3월 정규반 최대 10명</span></span>
+        </span>
+      </li>
+      <li><span>전화·문자 상담문의 365일 10:00~24:00</span></li>
+      <li><span>엄마·아빠 상담 모두 환영</span></li>
+    </ul>
     </div>
     </div>
   </div>
