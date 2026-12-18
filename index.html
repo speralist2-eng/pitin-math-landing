@@ -484,6 +484,46 @@
     color: var(--red-deep);
   }
   .theme-stat--txt b { font-size: clamp(18px, 4.8vw, 23px); letter-spacing: -0.05em; }
+  .theme-stat--num b { white-space: nowrap; }
+  /* 100테마 강조 박스 */
+  .theme-hook {
+    display: grid;
+    justify-items: start;
+    gap: 7px;
+    margin: 0 0 20px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(227,176,75,0.13), rgba(224,35,58,0.07));
+    border: 1px solid rgba(227,176,75,0.38);
+    box-shadow: var(--shadow-s);
+  }
+  .theme-hook-badge {
+    display: inline-block;
+    margin-bottom: 3px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--navy-800);
+    color: var(--gold);
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    line-height: 1.35;
+    word-break: keep-all;
+  }
+  .theme-hook p {
+    margin: 0;
+    font-size: clamp(13.5px, 4vw, 15.5px);
+    line-height: 1.5;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    word-break: keep-all;
+  }
+  .theme-hook b {
+    display: inline-block;
+    margin-right: 2px;
+    font-weight: 900;
+    color: var(--red-deep);
+  }
   .theme-stat strong {
     display: block;
     margin-top: 5px;
@@ -1673,6 +1713,7 @@
           <span class="t-sub"><span class="t-nw">1~2월 개별진도반 정원 5명</span> · <span class="t-nw">3월 정규반 최대 10명</span></span>
         </span>
       </li>
+      <li><span>등록 시, 2월까지 <strong>클리닉 월 2회 무료 제공</strong></span></li>
       <li><span>전화·문자 상담문의 365일 10:00~24:00</span></li>
       <li><span>엄마·아빠 상담 모두 환영</span></li>
     </ul>
@@ -1697,8 +1738,8 @@
       </div>
 
       <div class="theme-stats">
-        <div class="theme-stat rise">
-          <b>100</b>
+        <div class="theme-stat theme-stat--num rise">
+          <b>100가지</b>
           <strong>학기별 핵심 테마</strong>
           <span>10×10 도감, 한 칸이 개념·문항 테마 1개</span>
         </div>
@@ -1717,6 +1758,12 @@
           <strong>정기 리포트 제공</strong>
           <span>채워지는 과정과 남은 구멍을 정기적으로 공유</span>
         </div>
+      </div>
+
+      <div class="theme-hook rise">
+        <span class="theme-hook-badge">피트인클럽만의 명확한 시스템</span>
+        <p><b>아이에게는</b> 100개의 스티커를 채우며 게임처럼 수학을!</p>
+        <p><b>부모님께는</b> 100개의 바코드로 한눈에 아이의 구멍을!</p>
       </div>
 
       <div class="theme-gallery">
