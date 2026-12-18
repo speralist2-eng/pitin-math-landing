@@ -1570,6 +1570,11 @@
     overflow: hidden;
     text-overflow: ellipsis;
   }
+  .sticky-info .sticky-line-short { display: none; }
+  @media (max-width: 479px) {
+    .sticky-info .sticky-line-full { display: none; }
+    .sticky-info .sticky-line-short { display: inline; }
+  }
   .sticky-actions { display: flex; gap: 8px; flex-shrink: 0; }
   .sticky-actions a {
     display: inline-flex;
@@ -2271,7 +2276,8 @@
 <div class="sticky">
   <div class="sticky-info">
     <strong>무료 진단평가 · 상담 신청</strong>
-    <span>365일 10:00~24:00 전화·문자 · 엄마·아빠 환영</span>
+    <span class="sticky-line-full">365일 10:00~24:00 전화·문자 / 아빠·엄마 모두 환영</span>
+    <span class="sticky-line-short">전화·문자 / 아빠·엄마 모두 환영</span>
   </div>
   <div class="sticky-actions">
     <a class="s-call" href="tel:01023100589">
