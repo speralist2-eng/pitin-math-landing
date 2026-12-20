@@ -9,7 +9,10 @@
     { "source": "/xbanner", "destination": "/index.html" },
     { "source": "/grad", "destination": "/index.html" },
     { "source": "/kakao", "destination": "/index.html" },
-    { "source": "/blog", "destination": "/index.html" }
+    { "source": "/blog", "destination": "/index.html" },
+    { "source": "/guides/barcode", "destination": "/guides/barcode.html" },
+    { "source": "/guides/diagnosis", "destination": "/guides/diagnosis.html" },
+    { "source": "/guides/faq", "destination": "/guides/faq.html" }
   ],
   "redirects": [
     { "source": "/carrot/", "destination": "/carrot", "permanent": true },
@@ -22,6 +25,9 @@
     { "source": "/grad/", "destination": "/grad", "permanent": true },
     { "source": "/kakao/", "destination": "/kakao", "permanent": true },
     { "source": "/blog/", "destination": "/blog", "permanent": true },
+    { "source": "/guides/barcode/", "destination": "/guides/barcode", "permanent": true },
+    { "source": "/guides/diagnosis/", "destination": "/guides/diagnosis", "permanent": true },
+    { "source": "/guides/faq/", "destination": "/guides/faq", "permanent": true },
     { "source": "/ig", "destination": "https://www.instagram.com/1stpit.math", "permanent": true },
     { "source": "/ig/", "destination": "/ig", "permanent": true },
     { "source": "/instagram", "destination": "https://www.instagram.com/1stpit.math", "permanent": true },

@@ -1752,6 +1752,91 @@
     .ch-card { padding: 11px 13px; gap: 11px; }
     .ch-ico { width: 36px; height: 36px; }
   }
+
+  /* ---------- 학부모 무료 가이드 보관함 ---------- */
+  .vault {
+    background: #060C1B;
+    color: #EEF2FA;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding: 52px 0 50px;
+  }
+  @media (min-width: 900px) {
+    .vault { padding: 64px 0 58px; }
+  }
+  .vault-head { margin-bottom: 22px; }
+  .vault .eyebrow { color: var(--gold); }
+  .vault .eyebrow::before { background: var(--gold); }
+  .vault-title {
+    font-size: clamp(20px, 4.2vw, 28px);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.32;
+    margin: 10px 0 8px;
+    color: #fff;
+  }
+  .vault-lede {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(238,242,250,0.68);
+  }
+  .vault-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 760px) {
+    .vault-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  }
+  .vault-card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+    padding: 17px 16px 15px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: #fff;
+    text-decoration: none;
+    transition: transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  .vault-card:hover { border-color: rgba(227,176,75,0.7); background: rgba(255,255,255,0.09); transform: translateY(-1px); }
+  .vault-card:active { transform: translateY(0); }
+  .vault-card:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .vault-chip {
+    align-self: flex-start;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--gold);
+    background: rgba(227,176,75,0.14);
+    border: 1px solid rgba(227,176,75,0.34);
+    border-radius: 999px;
+    padding: 3px 10px;
+    line-height: 1.5;
+  }
+  .vault-card h3 {
+    margin: 0;
+    font-size: 15.5px;
+    font-weight: 800;
+    line-height: 1.46;
+    letter-spacing: -0.02em;
+    color: #fff;
+  }
+  .vault-card p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.65;
+    color: rgba(238,242,250,0.66);
+  }
+  .vault-go {
+    margin-top: auto;
+    padding-top: 3px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--gold);
+  }
 </style>
 </head>
 <body>
@@ -2441,6 +2526,40 @@
       <span class="ch-foot-item">전화를 받지 못하면 <a href="sms:010-2310-0589">문자 010-2310-0589</a> 남겨주시면 콜백 드립니다.</span>
       <span class="ch-foot-item">고등·수능·정시 전문 <a href="https://blog.naver.com/stardeer1" target="_blank" rel="noopener">1등급수학학원 본원 블로그 ↗</a></span>
     </p>
+  </div>
+</section>
+
+<!-- ── 학부모 무료 가이드 보관함 ─────────────────────────── -->
+<section class="vault" id="guides" aria-labelledby="guides-title">
+  <div class="wrap">
+    <div class="vault-head">
+      <span class="eyebrow">Free Guide Vault</span>
+      <h2 class="vault-title" id="guides-title">학부모 무료 가이드 보관함</h2>
+      <p class="vault-lede">릴스·댓글 키워드로 보내 드린 무료 가이드를 한곳에 모았습니다. 키워드 하나로 바로 열립니다.</p>
+    </div>
+
+    <div class="vault-grid">
+      <a class="vault-card" href="/guides/barcode">
+        <span class="vault-chip">댓글 '바코드'</span>
+        <h3>100대 테마 바코드 수학, 우리 아이 구멍 10초 점검 가이드</h3>
+        <p>2개월 정비에 바코드를 쓰는 이유, 진단 4칸, 좌표평면 9영역 5초 식탁 테스트.</p>
+        <span class="vault-go">가이드 열기 →</span>
+      </a>
+
+      <a class="vault-card" href="/guides/diagnosis">
+        <span class="vault-chip">댓글 '진단'</span>
+        <h3>영통 예비초6·예비중1 무료 100대 테마 바코드 진단평가 안내</h3>
+        <p>등록하지 않아도 분석표 증정, STEP 1~4 진행 순서, 소인수분해 5문제·7분 맛보기.</p>
+        <span class="vault-go">가이드 열기 →</span>
+      </a>
+
+      <a class="vault-card" href="/guides/faq">
+        <span class="vault-chip">댓글 '상담'</span>
+        <h3>피트인 클럽 수강료 · 시간표 · 자주 묻는 질문 한눈에</h3>
+        <p>확정 원비 5단계, 월~목 3~5 / 4~7 / 6~10 시간표, 금요 격주 클리닉, 핵심 FAQ 5개.</p>
+        <span class="vault-go">가이드 열기 →</span>
+      </a>
+    </div>
   </div>
 </section>
 
