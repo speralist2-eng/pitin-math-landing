@@ -786,9 +786,11 @@ details.answer[open] summary::after { content: "−"; }
   line-height: 1;
 }
 .fee-price small { font-size: 11.5px; font-weight: 700; margin-left: 1px; }
+.fee-price--inq { font-size: 17px; letter-spacing: -0.02em; }
 @media (max-width: 359px) {
   .fee-row { gap: 8px; padding: 11px 11px; }
   .fee-price { font-size: 19px; }
+  .fee-price--inq { font-size: 15px; }
   .fee-info strong { font-size: 13px; }
 }
 
