@@ -8,7 +8,8 @@
     { "source": "/banner", "destination": "/index.html" },
     { "source": "/xbanner", "destination": "/index.html" },
     { "source": "/grad", "destination": "/index.html" },
-    { "source": "/kakao", "destination": "/index.html" }
+    { "source": "/kakao", "destination": "/index.html" },
+    { "source": "/blog", "destination": "/index.html" }
   ],
   "redirects": [
     { "source": "/carrot/", "destination": "/carrot", "permanent": true },
@@ -19,6 +20,11 @@
     { "source": "/banner/", "destination": "/banner", "permanent": true },
     { "source": "/xbanner/", "destination": "/xbanner", "permanent": true },
     { "source": "/grad/", "destination": "/grad", "permanent": true },
-    { "source": "/kakao/", "destination": "/kakao", "permanent": true }
+    { "source": "/kakao/", "destination": "/kakao", "permanent": true },
+    { "source": "/blog/", "destination": "/blog", "permanent": true },
+    { "source": "/ig", "destination": "https://www.instagram.com/1stpit.math", "permanent": true },
+    { "source": "/ig/", "destination": "/ig", "permanent": true },
+    { "source": "/instagram", "destination": "https://www.instagram.com/1stpit.math", "permanent": true },
+    { "source": "/instagram/", "destination": "/instagram", "permanent": true }
   ]
 }
