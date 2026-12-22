@@ -1,0 +1,31 @@
+# 1stpit.kr — 1등급수학학원 피트인 클럽 (초·중등 전담)
+# AI 검색 및 주요 검색엔진 크롤러 허용
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://www.1stpit.kr/sitemap.xml
