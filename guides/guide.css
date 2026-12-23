@@ -823,6 +823,18 @@ details.answer[open] summary::after { content: "−"; }
 .tslot p { margin: 0; font-size: 12.5px; line-height: 1.65; color: var(--ink-2); }
 .tslot p + p { margin-top: 4px; }
 .tslot p strong { color: #fff; font-weight: 800; }
+.fee-time--multi { white-space: normal; line-height: 1.5; }
+.tt-days { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 14px 0 0; }
+.tt-day { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.tt-dayhead { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 0 2px; }
+.tt-dayhead b { font-size: 15px; font-weight: 900; color: var(--gold-bright); letter-spacing: -0.02em; }
+.tt-dayhead span { font-size: 11.5px; font-weight: 700; color: var(--ink-3); }
+.tslot--soon { display: flex; align-items: center; justify-content: center; min-height: 84px; border-style: dashed; background: transparent; }
+.tslot-time--soon { margin-bottom: 0; background: transparent; border-color: var(--line); color: var(--ink-3); }
+@media (min-width: 640px) {
+  .tt-days { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
+  .tslot--soon { min-height: 112px; }
+}
 
 /* ---------- FAQ ---------- */
 .faq { display: grid; gap: 9px; margin: 12px 0 0; }
